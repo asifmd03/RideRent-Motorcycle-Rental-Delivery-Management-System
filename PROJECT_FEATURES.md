@@ -553,5 +553,48 @@ TASKS (Trello checklist)
 - [ ] Enter registration details.
 - [ ] Check for duplicate email registration.
 - [ ] Create the customer account.
+Card serial : T-12
+Trello card : CU-US-02 - Log in to my account
+Module      : Customer
+Labels      : Customer, Priority: High
+Estimate    : 1d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to log in to my account
+So that I can access my personal dashboard and rental information
+
+ACCEPTANCE CRITERIA
+- Valid credentials open the Customer dashboard.
+- Invalid credentials display an error message.
+
+TASKS (Trello checklist)
+- [ ] Enter email or username
+- [ ] Enter password
+- [ ] Validate credentials and open the Customer dashboard
+- [ ] Display an error message for invalid credentials
+
+
+Card serial : T-13
+Trello card : CU-US-03 - Browse and filter available motorcycles
+Module      : Customer
+Labels      : Customer, Priority: High
+Estimate    : 1.5d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to browse and filter available motorcycles
+So that I can find motorcycles that match my preferences
+
+ACCEPTANCE CRITERIA
+- Available motorcycles are displayed.
+- Filtering options update the displayed motorcycles according to selected criteria.
+
+TASKS (Trello checklist)
+- [ ] Display available motorcycles
+- [ ] Select filtering criteria
+- [ ] Update the displayed motorcycles according to the filters
 
 

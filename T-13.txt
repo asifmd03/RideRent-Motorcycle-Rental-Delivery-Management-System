@@ -1,0 +1,20 @@
+Card serial : T-13
+Trello card : CU-US-03 - Browse and filter available motorcycles
+Module      : Customer
+Labels      : Customer, Priority: High
+Estimate    : 1.5d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to browse and filter available motorcycles
+So that I can find motorcycles that match my preferences
+
+ACCEPTANCE CRITERIA
+- Available motorcycles are displayed.
+- Filtering options update the displayed motorcycles according to selected criteria.
+
+TASKS (Trello checklist)
+- [ ] Display available motorcycles
+- [ ] Select filtering criteria
+- [ ] Update the displayed motorcycles according to the filters
