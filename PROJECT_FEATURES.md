@@ -203,6 +203,26 @@ TASKS (Trello checklist)
 - [ ] Record user actions with user identity and timestamp
 - [ ] Display the recorded activity logs
 
+Card serial : T-09
+Trello card : AD-US-09 - Generate rental and revenue reports
+Module      : Admin
+Labels      : Admin, Priority: Low
+Estimate    : 2d
+Assigned to : Sharfuddin Asif (24-57506-2)
+
+USER STORY
+As an Admin
+I want to generate rental and revenue reports
+So that I can evaluate rental activities and business performance
+
+ACCEPTANCE CRITERIA
+- The Admin can select a reporting period and view rental counts and recorded revenue information.
+
+TASKS (Trello checklist)
+- [ ] Select the reporting period
+- [ ] Display rental counts
+- [ ] Display recorded revenue information
+
 
 Card serial : T-41
 Trello card : MS-US-01 - Log in to the Maintenance Staff dashboard
