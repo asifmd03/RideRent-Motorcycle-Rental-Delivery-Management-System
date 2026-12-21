@@ -1,0 +1,19 @@
+Card serial : T-11
+Trello card : CU-US-01 - Register a new account
+Module      : Customer
+Labels      : Customer, Priority: High
+Estimate    : 1d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to register a new account
+So that I can access the motorcycle rental service
+
+ACCEPTANCE CRITERIA
+- The registration form accepts valid information, prevents duplicate email registration, and creates a customer account.
+
+TASKS (Trello checklist)
+- [ ] Enter registration details
+- [ ] Check for duplicate email registration
+- [ ] Create the customer account

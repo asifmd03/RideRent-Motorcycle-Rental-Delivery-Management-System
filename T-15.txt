@@ -1,0 +1,20 @@
+Card serial : T-15
+Trello card : CU-US-05 - Upload my driving license for verification
+Module      : Customer
+Labels      : Customer, Priority: High
+Estimate    : 1d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to upload my driving license for verification
+So that I can become eligible to rent a motorcycle
+
+ACCEPTANCE CRITERIA
+- A supported license document can be submitted.
+- Its verification status is displayed as Pending, Approved, or Rejected.
+
+TASKS (Trello checklist)
+- [ ] Select a supported license document
+- [ ] Submit the document for verification
+- [ ] Display the status as Pending, Approved, or Rejected

@@ -534,6 +534,223 @@ TASKS (Trello checklist)
 - [ ] Display the staff member's assigned delivery tasks
 - [ ] Show relevant booking information
 
+Card serial : T-11
+Trello card : CU-US-01 - Register a new account
+Module      : Customer
+Labels      : Customer, Priority: High
+Estimate    : 1d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to register a new account
+So that I can access the motorcycle rental service
+
+ACCEPTANCE CRITERIA
+- The registration form accepts valid information, prevents duplicate email registration, and creates a customer account.
+
+TASKS (Trello checklist)
+- [ ] Enter registration details.
+- [ ] Check for duplicate email registration.
+- [ ] Create the customer account.
+Card serial : T-12
+Trello card : CU-US-02 - Log in to my account
+Module      : Customer
+Labels      : Customer, Priority: High
+Estimate    : 1d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to log in to my account
+So that I can access my personal dashboard and rental information
+
+ACCEPTANCE CRITERIA
+- Valid credentials open the Customer dashboard.
+- Invalid credentials display an error message.
+
+TASKS (Trello checklist)
+- [ ] Enter email or username
+- [ ] Enter password
+- [ ] Validate credentials and open the Customer dashboard
+- [ ] Display an error message for invalid credentials
+
+
+Card serial : T-13
+Trello card : CU-US-03 - Browse and filter available motorcycles
+Module      : Customer
+Labels      : Customer, Priority: High
+Estimate    : 1.5d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to browse and filter available motorcycles
+So that I can find motorcycles that match my preferences
+
+ACCEPTANCE CRITERIA
+- Available motorcycles are displayed.
+- Filtering options update the displayed motorcycles according to selected criteria.
+
+TASKS (Trello checklist)
+- [ ] Display available motorcycles
+- [ ] Select filtering criteria
+- [ ] Update the displayed motorcycles according to the filters
+
+
+Card serial : T-14
+Trello card : CU-US-04 - View motorcycle details, rental prices, and availability
+Module      : Customer
+Labels      : Customer, Priority: High
+Estimate    : 1d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to view motorcycle details, rental prices, and availability
+So that I can choose a suitable motorcycle before booking
+
+ACCEPTANCE CRITERIA
+- Selecting a motorcycle displays its information, rental price, and current availability status.
+
+TASKS (Trello checklist)
+- [ ] Select a motorcycle
+- [ ] Display motorcycle information and rental price
+- [ ] Display current availability status
+
+
+Card serial : T-15
+Trello card : CU-US-05 - Upload my driving license for verification
+Module      : Customer
+Labels      : Customer, Priority: High
+Estimate    : 1d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to upload my driving license for verification
+So that I can become eligible to rent a motorcycle
+
+ACCEPTANCE CRITERIA
+- A supported license document can be submitted.
+- Its verification status is displayed as Pending, Approved, or Rejected.
+
+TASKS (Trello checklist)
+- [ ] Select a supported license document
+- [ ] Submit the document for verification
+- [ ] Display the status as Pending, Approved, or Rejected
+
+
+Card serial : T-16
+Trello card : CU-US-06 - Book a motorcycle for a selected rental period
+Module      : Customer
+Labels      : Customer, Priority: High
+Estimate    : 2d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to book a motorcycle for a selected rental period
+So that I can reserve a motorcycle when needed
+
+ACCEPTANCE CRITERIA
+- Customers with an approved license can select an available motorcycle and rental period.
+- A booking is created, and the estimated rental cost is displayed.
+
+TASKS (Trello checklist)
+- [ ] Check that the customer's license is approved
+- [ ] Select an available motorcycle and rental period
+- [ ] Display the estimated rental cost
+- [ ] Create the booking
+
+
+Card serial : T-17
+Trello card : CU-US-07 - Request home delivery of my booked motorcycle
+Module      : Customer
+Labels      : Customer, Priority: Medium
+Estimate    : 1d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to request home delivery of my booked motorcycle
+So that I can receive the motorcycle at my preferred location
+
+ACCEPTANCE CRITERIA
+- The customer can enter a valid delivery address.
+- The delivery request is saved and becomes available for processing.
+
+TASKS (Trello checklist)
+- [ ] Select the home delivery option for a booking
+- [ ] Enter a valid delivery address
+- [ ] Save the delivery request for processing
+
+
+Card serial : T-18
+Trello card : CU-US-08 - Make rental payments and view payment status
+Module      : Customer
+Labels      : Customer, Priority: High
+Estimate    : 2d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to make rental payments and view payment status
+So that I can complete my rental payment and confirm the transaction
+
+ACCEPTANCE CRITERIA
+- The payable amount is displayed.
+- A payment can be submitted through the supported payment method, and its resulting status is recorded against the booking.
+
+TASKS (Trello checklist)
+- [ ] Display the payable amount
+- [ ] Select a supported payment method
+- [ ] Submit the payment
+- [ ] Record and display the payment status for the booking
+
+
+Card serial : T-19
+Trello card : CU-US-09 - Track my booking and motorcycle delivery status
+Module      : Customer
+Labels      : Customer, Priority: Medium
+Estimate    : 1d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to track my booking and motorcycle delivery status
+So that I can know the progress of my rental request
+
+ACCEPTANCE CRITERIA
+- The customer can view booking and delivery statuses.
+- Updated statuses appear in the corresponding booking details.
+
+TASKS (Trello checklist)
+- [ ] View the booking status
+- [ ] View the delivery status
+- [ ] Display updated statuses in the booking details
+
+
+Card serial : T-20
+Trello card : CU-US-10 - View rental history and cancel eligible bookings
+Module      : Customer
+Labels      : Customer, Priority: Medium
+Estimate    : 1.5d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to view rental history and cancel eligible bookings
+So that I can review previous rentals and cancel bookings when necessary
+
+ACCEPTANCE CRITERIA
+- Current and previous bookings are displayed.
+- Cancellation is allowed only when the booking satisfies the system's cancellation rules, and the status is updated accordingly.
+
+TASKS (Trello checklist)
+- [ ] Display current and previous bookings
+- [ ] Check cancellation eligibility
+- [ ] Cancel an eligible booking and update its status
 
 Card serial : T-33
 Trello card : DS-US-03 - Accept or decline delivery assignments

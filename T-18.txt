@@ -1,0 +1,21 @@
+Card serial : T-18
+Trello card : CU-US-08 - Make rental payments and view payment status
+Module      : Customer
+Labels      : Customer, Priority: High
+Estimate    : 2d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to make rental payments and view payment status
+So that I can complete my rental payment and confirm the transaction
+
+ACCEPTANCE CRITERIA
+- The payable amount is displayed.
+- A payment can be submitted through the supported payment method, and its resulting status is recorded against the booking.
+
+TASKS (Trello checklist)
+- [ ] Display the payable amount
+- [ ] Select a supported payment method
+- [ ] Submit the payment
+- [ ] Record and display the payment status for the booking
