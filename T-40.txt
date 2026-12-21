@@ -1,0 +1,18 @@
+Card serial : T-40
+Trello card : DS-US-10 - View completed delivery and pickup history
+Module      : Delivery Staff
+Labels      : Delivery Staff, Priority: Low
+Estimate    : 1d
+Assigned to : Toufik Rahman (24-57546-2)
+
+USER STORY
+As a Delivery Staff
+I want to view completed delivery and pickup history
+So that I can review my previous delivery activities
+
+ACCEPTANCE CRITERIA
+- Completed delivery and pickup tasks are displayed with their dates, booking details, and final statuses.
+
+TASKS (Trello checklist)
+- [ ] Display completed delivery and pickup tasks
+- [ ] Show dates, booking details, and final statuses

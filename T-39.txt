@@ -1,0 +1,20 @@
+Card serial : T-39
+Trello card : DS-US-09 - Confirm motorcycle collection and return
+Module      : Delivery Staff
+Labels      : Delivery Staff, Priority: Medium
+Estimate    : 1d
+Assigned to : Toufik Rahman (24-57546-2)
+
+USER STORY
+As a Delivery Staff
+I want to confirm motorcycle collection and return
+So that I can complete the pickup process and update rental operations
+
+ACCEPTANCE CRITERIA
+- Collection confirmation is saved with a timestamp.
+- The pickup task status changes to Completed, and the return record becomes available to the Rental Manager.
+
+TASKS (Trello checklist)
+- [ ] Confirm the motorcycle collection
+- [ ] Save the collection timestamp
+- [ ] Mark the pickup task as Completed and make the return record available to the Rental Manager
