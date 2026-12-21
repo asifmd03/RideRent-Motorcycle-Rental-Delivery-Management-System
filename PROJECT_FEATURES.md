@@ -837,3 +837,44 @@ TASKS (Trello checklist)
 - [ ] Record the booking, delivery status, and completion timestamp
 
 
+Card serial : T-37
+Trello card : DS-US-07 - Record motorcycle condition during delivery
+Module      : Delivery Staff
+Labels      : Delivery Staff, Priority: Medium
+Estimate    : 1d
+Assigned to : Toufik Rahman (24-57546-2)
+
+USER STORY
+As a Delivery Staff
+I want to record motorcycle condition during delivery
+So that I can maintain a record of the motorcycle's condition at handover
+
+ACCEPTANCE CRITERIA
+- A condition report can be submitted for the assigned motorcycle.
+- The report is saved with the related delivery record.
+
+TASKS (Trello checklist)
+- [ ] Enter the motorcycle condition details
+- [ ] Submit the condition report
+- [ ] Save the report with the delivery record
+
+
+Card serial : T-38
+Trello card : DS-US-08 - View assigned motorcycle pickup tasks
+Module      : Delivery Staff
+Labels      : Delivery Staff, Priority: Medium
+Estimate    : 1d
+Assigned to : Toufik Rahman (24-57546-2)
+
+USER STORY
+As a Delivery Staff
+I want to view assigned motorcycle pickup tasks
+So that I can identify which motorcycles need to be collected
+
+ACCEPTANCE CRITERIA
+- Assigned pickup tasks display the relevant customer, motorcycle, location, and scheduled pickup details.
+
+TASKS (Trello checklist)
+- [ ] Display assigned pickup tasks
+- [ ] Show customer, motorcycle, location, and scheduled pickup details
+
