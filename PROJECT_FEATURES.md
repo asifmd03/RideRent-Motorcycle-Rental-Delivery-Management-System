@@ -223,6 +223,28 @@ TASKS (Trello checklist)
 - [ ] Display rental counts
 - [ ] Display recorded revenue information
 
+Card serial : T-10
+Trello card : AD-US-10 - View and update my personal profile
+Module      : Admin
+Labels      : Admin, Priority: Low
+Estimate    : 0.5d
+Assigned to : Sharfuddin Asif (24-57506-2)
+
+USER STORY
+As an Admin
+I want to view and update my personal profile
+So that I can maintain accurate account information
+
+ACCEPTANCE CRITERIA
+- Existing profile information is displayed.
+- Valid changes are saved successfully and a confirmation message appears.
+
+TASKS (Trello checklist)
+- [ ] Display current profile information
+- [ ] Edit profile fields
+- [ ] Save valid changes and show a confirmation message
+
+
 
 Card serial : T-41
 Trello card : MS-US-01 - Log in to the Maintenance Staff dashboard

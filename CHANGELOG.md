@@ -15,6 +15,7 @@ All notable changes to this project are listed here. Newest changes are at the t
 - T-07 (AD-US-07): Monitor motorcycle rental bookings.
 - T-08 (AD-US-08): View system activity logs.
 - T-09 (AD-US-09): Generate rental and revenue reports.
+- T-10 (AD-US-10): View and update my personal profile.
 - T-41 (MS-US-01): Log in to the Maintenance Staff dashboard.
 - T-42 (MS-US-02): View assigned motorcycle maintenance tasks.
 - T-21 (RM-US-01): Log in to the Rental Manager dashboard.
