@@ -28,7 +28,8 @@ feature/T-02
 * T-21 (RM-US-01): Log in to the Rental Manager dashboard.
 
 * T-22 (RM-US-02): Add new motorcycles to the rental inventory.
-=======
+
 * T-43 (MS-US-03): Inspect motorcycles for mechanical problems.
+* T-44 (MS-US-04): Record motorcycle inspection results.
 
 
