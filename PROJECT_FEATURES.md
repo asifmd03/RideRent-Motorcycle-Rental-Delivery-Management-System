@@ -493,3 +493,26 @@ TASKS (Trello checklist)
 - [ ] Submit a completed motorcycle for review
 - [ ] Keep the motorcycle unavailable until the Rental Manager authorizes return to service
 
+Card serial : T-31
+Trello card : DS-US-01 - Log in to the Delivery Staff dashboard
+Module      : Delivery Staff
+Labels      : Delivery Staff, Priority: High
+Estimate    : 1d
+Assigned to : Toufik Rahman (24-57546-2)
+
+USER STORY
+As a Delivery Staff
+I want to log in to the Delivery Staff dashboard
+So that I can access my assigned delivery activities
+
+ACCEPTANCE CRITERIA
+- Valid credentials open the Delivery Staff dashboard.
+- Invalid credentials display an error message.
+
+TASKS (Trello checklist)
+- [ ] Enter email or username
+- [ ] Enter password
+- [ ] Validate credentials and open the Delivery Staff dashboard
+- [ ] Display an error message for invalid credentials
+
+
