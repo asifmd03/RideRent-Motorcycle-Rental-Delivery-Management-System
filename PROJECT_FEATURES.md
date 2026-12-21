@@ -144,4 +144,23 @@ TASKS (Trello checklist)
 - [ ] Enter password
 - [ ] Validate credentials and open the Maintenance Staff dashboard
 - [ ] Display an error message for invalid credentials
+ours
+Card serial : T-42
+Trello card : MS-US-02 - View assigned motorcycle maintenance tasks
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: High
+Estimate    : 1d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to view assigned motorcycle maintenance tasks
+So that I can identify motorcycles that require inspection or repair
+
+ACCEPTANCE CRITERIA
+- The dashboard displays assigned maintenance tasks with motorcycle details, reported issues, and current task status.
+
+TASKS (Trello checklist)
+- [ ] Display assigned maintenance tasks
+- [ ] Show motorcycle details, reported issues, and current task status
 

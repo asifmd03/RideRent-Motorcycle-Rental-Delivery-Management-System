@@ -13,3 +13,4 @@ All notable changes to this project are listed here. Newest changes are at the t
 
 dev
 - T-41 (MS-US-01): Log in to the Maintenance Staff dashboard.
+-T-42 (MS-US-02) : View assigned motorcycle maintenance tasks
