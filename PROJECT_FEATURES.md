@@ -124,6 +124,28 @@ TASKS (Trello checklist)
 - [ ] View customer details and permitted account information
 
 
+feature/T-04
+Card serial : T-04
+Trello card : AD-US-04 - Assign and update staff roles
+Module      : Admin
+Labels      : Admin, Priority: Medium
+Estimate    : 1d
+Assigned to : Sharfuddin Asif (24-57506-2)
+
+USER STORY
+As an Admin
+I want to assign and update staff roles
+So that I can control staff responsibilities and system permissions
+
+ACCEPTANCE CRITERIA
+- The Admin can select an existing staff member and update their role.
+- The system saves the change and applies the corresponding permissions.
+
+TASKS (Trello checklist)
+- [ ] Select an existing staff member
+- [ ] Choose the new role
+- [ ] Save the change and apply the corresponding permissions
+
 Card serial : T-41
 Trello card : MS-US-01 - Log in to the Maintenance Staff dashboard
 Module      : Maintenance Staff
@@ -173,6 +195,7 @@ TASKS (Trello checklist)
 - **Branch:** `feature/T-21`
 - **User story:** As a Rental Manager, I want to log in to the Rental Manager dashboard, so that I can access motorcycle rental management functions.
 - **Acceptance criteria:** Valid credentials open the Rental Manager dashboard. Invalid credentials display an error message.
+feature/T-43
 
 Card serial : T-43
 Trello card : MS-US-03 - Inspect motorcycles for mechanical problems
@@ -192,3 +215,6 @@ ACCEPTANCE CRITERIA
 TASKS (Trello checklist)
 - [ ] Open an assigned inspection task
 - [ ] Record the condition of mechanical components
+
+ 
+ dev
