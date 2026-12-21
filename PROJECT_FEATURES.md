@@ -59,14 +59,13 @@ their 10 cards in the feature branch of that card.
 | T-50 | MS-US-10 | View maintenance history and submit motorcycles for return-to-service approval | Sohan Ahmed |
 
 ## Feature details
-feature/T-02
+
 Card serial : T-02
 Trello card : AD-US-02 - Create new staff accounts
 
 
 Card serial : T-01
 Trello card : AD-US-01 - Log in to the Admin dashboard
- dev
 Module      : Admin
 Labels      : Admin, Priority: High
 Estimate    : 1d
@@ -74,7 +73,6 @@ Assigned to : Sharfuddin Asif (24-57506-2)
 
 USER STORY
 As an Admin
-feature/T-02
 I want to create new staff accounts
 So that I can register staff members in the system
 
@@ -100,7 +98,7 @@ TASKS (Trello checklist)
 - [ ] Validate credentials and open the Admin dashboard
 - [ ] Display an error message for invalid credentials
 
-feature/T-03
+
 
 
 Card serial : T-03
@@ -124,7 +122,7 @@ TASKS (Trello checklist)
 - [ ] View customer details and permitted account information
 
 
-feature/T-04
+
 Card serial : T-04
 Trello card : AD-US-04 - Assign and update staff roles
 Module      : Admin
@@ -205,7 +203,7 @@ Branch: feature/T-22
 User story: As a Rental Manager, I want to add new motorcycles to the rental inventory, so that I can increase the number of motorcycles available for rental.
 Acceptance criteria: Valid motorcycle information can be submitted. The new motorcycle is saved and appears in the inventory list.
 
-feature/T-43
+
 
 Card serial : T-43
 Trello card : MS-US-03 - Inspect motorcycles for mechanical problems
@@ -249,6 +247,27 @@ TASKS (Trello checklist)
 - [ ] Save the findings with the motorcycle, inspection date, and staff identity
 
 
+Card serial : T-46
+Trello card : MS-US-06 - Update maintenance task status
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: High
+Estimate    : 0.5d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to update maintenance task status
+So that I can track the progress of motorcycle maintenance work
+
+ACCEPTANCE CRITERIA
+- Authorized maintenance tasks can be updated to statuses such as Pending, In Progress, and Completed. Changes are saved and displayed.
+
+TASKS (Trello checklist)
+- [ ] Select a maintenance task
+- [ ] Choose a status (Pending, In Progress, Completed)
+- [ ] Save and display the updated status
+
+
 T-23: Update Existing Motorcycle Information
 
 User Story: As a Rental Manager, I want to update existing motorcycle information so that I can maintain accurate motorcycle details.
@@ -263,3 +282,4 @@ Tasks:
 Select a motorcycle from the inventory.
 Edit permitted motorcycle information.
 Save the changes to the inventory.
+
