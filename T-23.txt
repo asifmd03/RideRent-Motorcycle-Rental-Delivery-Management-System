@@ -1,0 +1,20 @@
+Card serial : T-23
+Trello card : RM-US-03 - Update existing motorcycle information
+Module      : Rental Manager
+Labels      : Rental Manager, Priority: Medium
+Estimate    : 0.5d
+Assigned to : Saiham Yousuf (24-57515-2)
+
+USER STORY
+As a Rental Manager
+I want to update existing motorcycle information
+So that I can maintain accurate motorcycle details
+
+ACCEPTANCE CRITERIA
+- The manager can edit permitted motorcycle information.
+- Saved changes appear in the inventory.
+
+TASKS (Trello checklist)
+- [ ] Select a motorcycle from the inventory
+- [ ] Edit permitted motorcycle information
+- [ ] Save the changes to the inventory

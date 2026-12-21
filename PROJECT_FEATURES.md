@@ -247,3 +247,19 @@ ACCEPTANCE CRITERIA
 TASKS (Trello checklist)
 - [ ] Enter inspection findings
 - [ ] Save the findings with the motorcycle, inspection date, and staff identity
+
+
+T-23: Update Existing Motorcycle Information
+
+User Story: As a Rental Manager, I want to update existing motorcycle information so that I can maintain accurate motorcycle details.
+
+Acceptance Criteria:
+
+The manager can edit permitted motorcycle information.
+Saved changes appear in the inventory.
+
+Tasks:
+
+Select a motorcycle from the inventory.
+Edit permitted motorcycle information.
+Save the changes to the inventory.
