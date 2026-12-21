@@ -1,0 +1,61 @@
+# RideRent - Project Features
+
+Each feature below comes from a card on the Trello board. Every member adds a section for each of
+their 10 cards in the feature branch of that card.
+
+## Cards (one text file per card)
+
+| Serial | Trello card | Feature | Member |
+|---|---|---|---|
+| T-01 | AD-US-01 | Log in to the Admin dashboard | Sharfuddin Asif |
+| T-02 | AD-US-02 | Create new staff accounts | Sharfuddin Asif |
+| T-03 | AD-US-03 | View and manage customer accounts | Sharfuddin Asif |
+| T-04 | AD-US-04 | Assign and update staff roles | Sharfuddin Asif |
+| T-05 | AD-US-05 | Approve or reject customer driving licenses | Sharfuddin Asif |
+| T-06 | AD-US-06 | Activate or deactivate user accounts | Sharfuddin Asif |
+| T-07 | AD-US-07 | Monitor motorcycle rental bookings | Sharfuddin Asif |
+| T-08 | AD-US-08 | View system activity logs | Sharfuddin Asif |
+| T-09 | AD-US-09 | Generate rental and revenue reports | Sharfuddin Asif |
+| T-10 | AD-US-10 | View and update my personal profile | Sharfuddin Asif |
+| T-11 | CU-US-01 | Register a new account | Saimun Haque Fahim |
+| T-12 | CU-US-02 | Log in to my account | Saimun Haque Fahim |
+| T-13 | CU-US-03 | Browse and filter available motorcycles | Saimun Haque Fahim |
+| T-14 | CU-US-04 | View motorcycle details, rental prices, and availability | Saimun Haque Fahim |
+| T-15 | CU-US-05 | Upload my driving license for verification | Saimun Haque Fahim |
+| T-16 | CU-US-06 | Book a motorcycle for a selected rental period | Saimun Haque Fahim |
+| T-17 | CU-US-07 | Request home delivery of my booked motorcycle | Saimun Haque Fahim |
+| T-18 | CU-US-08 | Make rental payments and view payment status | Saimun Haque Fahim |
+| T-19 | CU-US-09 | Track my booking and motorcycle delivery status | Saimun Haque Fahim |
+| T-20 | CU-US-10 | View rental history and cancel eligible bookings | Saimun Haque Fahim |
+| T-21 | RM-US-01 | Log in to the Rental Manager dashboard | Saiham Yousuf |
+| T-22 | RM-US-02 | Add new motorcycles to the rental inventory | Saiham Yousuf |
+| T-23 | RM-US-03 | Update existing motorcycle information | Saiham Yousuf |
+| T-24 | RM-US-04 | Remove or deactivate motorcycles from the rental list | Saiham Yousuf |
+| T-25 | RM-US-05 | Manage motorcycle availability and rental status | Saiham Yousuf |
+| T-26 | RM-US-06 | Approve or reject customer booking requests | Saiham Yousuf |
+| T-27 | RM-US-07 | Assign motorcycle delivery tasks to delivery staff | Saiham Yousuf |
+| T-28 | RM-US-08 | Manage motorcycle return records and late return charges | Saiham Yousuf |
+| T-29 | RM-US-09 | Create maintenance requests for motorcycles | Saiham Yousuf |
+| T-30 | RM-US-10 | View rental records and generate rental reports | Saiham Yousuf |
+| T-31 | DS-US-01 | Log in to the Delivery Staff dashboard | Toufik Rahman |
+| T-32 | DS-US-02 | View assigned motorcycle delivery tasks | Toufik Rahman |
+| T-33 | DS-US-03 | Accept or decline delivery assignments | Toufik Rahman |
+| T-34 | DS-US-04 | View customer delivery addresses and contact information | Toufik Rahman |
+| T-35 | DS-US-05 | Update delivery status | Toufik Rahman |
+| T-36 | DS-US-06 | Confirm successful motorcycle delivery | Toufik Rahman |
+| T-37 | DS-US-07 | Record motorcycle condition during delivery | Toufik Rahman |
+| T-38 | DS-US-08 | View assigned motorcycle pickup tasks | Toufik Rahman |
+| T-39 | DS-US-09 | Confirm motorcycle collection and return | Toufik Rahman |
+| T-40 | DS-US-10 | View completed delivery and pickup history | Toufik Rahman |
+| T-41 | MS-US-01 | Log in to the Maintenance Staff dashboard | Sohan Ahmed |
+| T-42 | MS-US-02 | View assigned motorcycle maintenance tasks | Sohan Ahmed |
+| T-43 | MS-US-03 | Inspect motorcycles for mechanical problems | Sohan Ahmed |
+| T-44 | MS-US-04 | Record motorcycle inspection results | Sohan Ahmed |
+| T-45 | MS-US-05 | Report motorcycle damage or technical issues | Sohan Ahmed |
+| T-46 | MS-US-06 | Update maintenance task status | Sohan Ahmed |
+| T-47 | MS-US-07 | Record completed motorcycle repairs | Sohan Ahmed |
+| T-48 | MS-US-08 | Track replaced motorcycle parts and maintenance costs | Sohan Ahmed |
+| T-49 | MS-US-09 | Inspect helmets and record their condition | Sohan Ahmed |
+| T-50 | MS-US-10 | View maintenance history and submit motorcycles for return-to-service approval | Sohan Ahmed |
+
+## Feature details
