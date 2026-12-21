@@ -1,0 +1,20 @@
+Card serial : T-48
+Trello card : MS-US-08 - Track replaced motorcycle parts and maintenance costs
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: Low
+Estimate    : 1.5d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to track replaced motorcycle parts and maintenance costs
+So that I can maintain accurate records of repair expenses
+
+ACCEPTANCE CRITERIA
+- Replaced parts, quantities, and costs can be entered.
+- The system saves these records and calculates the recorded maintenance total.
+
+TASKS (Trello checklist)
+- [ ] Enter replaced parts, quantities, and costs
+- [ ] Save the records
+- [ ] Calculate the recorded maintenance total

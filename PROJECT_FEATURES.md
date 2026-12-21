@@ -59,14 +59,13 @@ their 10 cards in the feature branch of that card.
 | T-50 | MS-US-10 | View maintenance history and submit motorcycles for return-to-service approval | Sohan Ahmed |
 
 ## Feature details
-feature/T-02
+
 Card serial : T-02
 Trello card : AD-US-02 - Create new staff accounts
 
 
 Card serial : T-01
 Trello card : AD-US-01 - Log in to the Admin dashboard
- dev
 Module      : Admin
 Labels      : Admin, Priority: High
 Estimate    : 1d
@@ -74,7 +73,6 @@ Assigned to : Sharfuddin Asif (24-57506-2)
 
 USER STORY
 As an Admin
-feature/T-02
 I want to create new staff accounts
 So that I can register staff members in the system
 
@@ -99,6 +97,8 @@ TASKS (Trello checklist)
 - [ ] Enter password
 - [ ] Validate credentials and open the Admin dashboard
 - [ ] Display an error message for invalid credentials
+
+
 
 
 Card serial : T-03
@@ -194,6 +194,7 @@ TASKS (Trello checklist)
 - **User story:** As a Rental Manager, I want to log in to the Rental Manager dashboard, so that I can access motorcycle rental management functions.
 - **Acceptance criteria:** Valid credentials open the Rental Manager dashboard. Invalid credentials display an error message.
 
+
 Card serial : T-05
 Trello card : AD-US-05 - Approve or reject customer driving licenses
 Module      : Admin
@@ -215,4 +216,178 @@ TASKS (Trello checklist)
 - [ ] View license details and document
 - [ ] Mark the license as Approved or Rejected
 - [ ] Show the verification status to the customer
+
+
+
+
+T-22: Add new motorcycles to the rental inventory (RM-US-02)
+Module: Rental Manager
+Member: Saiham Yousuf
+Branch: feature/T-22
+User story: As a Rental Manager, I want to add new motorcycles to the rental inventory, so that I can increase the number of motorcycles available for rental.
+Acceptance criteria: Valid motorcycle information can be submitted. The new motorcycle is saved and appears in the inventory list.
+
+
+
+Card serial : T-43
+Trello card : MS-US-03 - Inspect motorcycles for mechanical problems
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: Medium
+Estimate    : 1d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to inspect motorcycles for mechanical problems
+So that I can identify issues that may affect motorcycle performance or safety
+
+ACCEPTANCE CRITERIA
+- The staff member can open an assigned inspection task and record the condition of the motorcycle's mechanical components.
+
+TASKS (Trello checklist)
+- [ ] Open an assigned inspection task
+- [ ] Record the condition of mechanical components
+
+ 
+
+
+Card serial : T-44
+Trello card : MS-US-04 - Record motorcycle inspection results
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: Medium
+Estimate    : 1d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to record motorcycle inspection results
+So that I can maintain accurate inspection records
+
+ACCEPTANCE CRITERIA
+- Inspection findings can be submitted and saved with the motorcycle information, inspection date, and staff identity.
+
+TASKS (Trello checklist)
+- [ ] Enter inspection findings
+- [ ] Save the findings with the motorcycle, inspection date, and staff identity
+
+
+Card serial : T-46
+Trello card : MS-US-06 - Update maintenance task status
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: High
+Estimate    : 0.5d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to update maintenance task status
+So that I can track the progress of motorcycle maintenance work
+
+ACCEPTANCE CRITERIA
+- Authorized maintenance tasks can be updated to statuses such as Pending, In Progress, and Completed. Changes are saved and displayed.
+
+TASKS (Trello checklist)
+- [ ] Select a maintenance task
+- [ ] Choose a status (Pending, In Progress, Completed)
+- [ ] Save and display the updated status
+
+
+T-23: Update Existing Motorcycle Information
+
+User Story: As a Rental Manager, I want to update existing motorcycle information so that I can maintain accurate motorcycle details.
+
+Acceptance Criteria:
+
+The manager can edit permitted motorcycle information.
+Saved changes appear in the inventory.
+
+Tasks:
+
+Select a motorcycle from the inventory.
+Edit permitted motorcycle information.
+Save the changes to the inventory.
+
+
+Card serial : T-47
+Trello card : MS-US-07 - Record completed motorcycle repairs
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: Medium
+Estimate    : 1d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to record completed motorcycle repairs
+So that I can maintain a history of repair activities
+
+ACCEPTANCE CRITERIA
+- Repair details can be submitted for a maintenance task.
+- The completed repair record is saved against the motorcycle.
+
+TASKS (Trello checklist)
+- [ ] Enter repair details for a maintenance task
+- [ ] Save the completed repair record against the motorcycle
+
+Card serial : T-48
+Trello card : MS-US-08 - Track replaced motorcycle parts and maintenance costs
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: Low
+Estimate    : 1.5d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to track replaced motorcycle parts and maintenance costs
+So that I can maintain accurate records of repair expenses
+
+ACCEPTANCE CRITERIA
+- Replaced parts, quantities, and costs can be entered.
+- The system saves these records and calculates the recorded maintenance total.
+
+TASKS (Trello checklist)
+- [ ] Enter replaced parts, quantities, and costs
+- [ ] Save the records
+- [ ] Calculate the recorded maintenance total
+
+Card serial : T-49
+Trello card : MS-US-09 - Inspect helmets and record their condition
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: Medium
+Estimate    : 1d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to inspect helmets and record their condition
+So that I can help maintain the condition of protective equipment provided with motorcycles
+
+ACCEPTANCE CRITERIA
+- Helmet inspection results can be recorded.
+- Items identified as damaged are marked as unsuitable for rental use.
+
+TASKS (Trello checklist)
+- [ ] Select a helmet
+- [ ] Record the inspection result
+- [ ] Mark damaged helmets as unsuitable for rental use
+
+Card serial : T-50
+Trello card : MS-US-10 - View maintenance history and submit motorcycles for return-to-service approval
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: Medium
+Estimate    : 1.5d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to view maintenance history and submit motorcycles for return-to-service approval
+So that I can review previous maintenance work and request that repaired motorcycles become available again
+
+ACCEPTANCE CRITERIA
+- The system displays motorcycle maintenance history.
+- Staff can submit a completed motorcycle for review, and its availability remains restricted until the Rental Manager authorizes its return to service.
+
+TASKS (Trello checklist)
+- [ ] Display the motorcycle's maintenance history
+- [ ] Submit a completed motorcycle for review
+- [ ] Keep the motorcycle unavailable until the Rental Manager authorizes return to service
 
