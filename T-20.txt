@@ -1,0 +1,20 @@
+Card serial : T-20
+Trello card : CU-US-10 - View rental history and cancel eligible bookings
+Module      : Customer
+Labels      : Customer, Priority: Medium
+Estimate    : 1.5d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to view rental history and cancel eligible bookings
+So that I can review previous rentals and cancel bookings when necessary
+
+ACCEPTANCE CRITERIA
+- Current and previous bookings are displayed.
+- Cancellation is allowed only when the booking satisfies the system's cancellation rules, and the status is updated accordingly.
+
+TASKS (Trello checklist)
+- [ ] Display current and previous bookings
+- [ ] Check cancellation eligibility
+- [ ] Cancel an eligible booking and update its status

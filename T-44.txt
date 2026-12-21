@@ -1,0 +1,18 @@
+Card serial : T-44
+Trello card : MS-US-04 - Record motorcycle inspection results
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: Medium
+Estimate    : 1d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to record motorcycle inspection results
+So that I can maintain accurate inspection records
+
+ACCEPTANCE CRITERIA
+- Inspection findings can be submitted and saved with the motorcycle information, inspection date, and staff identity.
+
+TASKS (Trello checklist)
+- [ ] Enter inspection findings
+- [ ] Save the findings with the motorcycle, inspection date, and staff identity

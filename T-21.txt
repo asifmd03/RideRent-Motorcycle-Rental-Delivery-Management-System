@@ -1,0 +1,21 @@
+Card serial : T-21
+Trello card : RM-US-01 - Log in to the Rental Manager dashboard
+Module      : Rental Manager
+Labels      : Rental Manager, Priority: High
+Estimate    : 1d
+Assigned to : Saiham Yousuf (24-57515-2)
+
+USER STORY
+As a Rental Manager
+I want to log in to the Rental Manager dashboard
+So that I can access motorcycle rental management functions
+
+ACCEPTANCE CRITERIA
+- Valid credentials open the Rental Manager dashboard.
+- Invalid credentials display an error message.
+
+TASKS (Trello checklist)
+- [ ] Enter email or username
+- [ ] Enter password
+- [ ] Validate credentials and open the Rental Manager dashboard
+- [ ] Display an error message for invalid credentials
