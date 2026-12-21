@@ -709,3 +709,25 @@ TASKS (Trello checklist)
 - [ ] Record and display the payment status for the booking
 
 
+Card serial : T-19
+Trello card : CU-US-09 - Track my booking and motorcycle delivery status
+Module      : Customer
+Labels      : Customer, Priority: Medium
+Estimate    : 1d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to track my booking and motorcycle delivery status
+So that I can know the progress of my rental request
+
+ACCEPTANCE CRITERIA
+- The customer can view booking and delivery statuses.
+- Updated statuses appear in the corresponding booking details.
+
+TASKS (Trello checklist)
+- [ ] View the booking status
+- [ ] View the delivery status
+- [ ] Display updated statuses in the booking details
+
+
