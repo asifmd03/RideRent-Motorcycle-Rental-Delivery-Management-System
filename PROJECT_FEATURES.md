@@ -816,3 +816,24 @@ TASKS (Trello checklist)
 - [ ] Choose a status (Pending, On the Way, Delivered)
 - [ ] Save the status change
 
+
+Card serial : T-36
+Trello card : DS-US-06 - Confirm successful motorcycle delivery
+Module      : Delivery Staff
+Labels      : Delivery Staff, Priority: High
+Estimate    : 1d
+Assigned to : Toufik Rahman (24-57546-2)
+
+USER STORY
+As a Delivery Staff
+I want to confirm successful motorcycle delivery
+So that I can record that the motorcycle has been handed over to the customer
+
+ACCEPTANCE CRITERIA
+- Delivery confirmation records the related booking, delivery status, and completion timestamp.
+
+TASKS (Trello checklist)
+- [ ] Confirm the handover to the customer
+- [ ] Record the booking, delivery status, and completion timestamp
+
+
