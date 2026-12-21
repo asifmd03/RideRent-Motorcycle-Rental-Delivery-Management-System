@@ -598,3 +598,24 @@ TASKS (Trello checklist)
 - [ ] Update the displayed motorcycles according to the filters
 
 
+Card serial : T-14
+Trello card : CU-US-04 - View motorcycle details, rental prices, and availability
+Module      : Customer
+Labels      : Customer, Priority: High
+Estimate    : 1d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to view motorcycle details, rental prices, and availability
+So that I can choose a suitable motorcycle before booking
+
+ACCEPTANCE CRITERIA
+- Selecting a motorcycle displays its information, rental price, and current availability status.
+
+TASKS (Trello checklist)
+- [ ] Select a motorcycle
+- [ ] Display motorcycle information and rental price
+- [ ] Display current availability status
+
+
