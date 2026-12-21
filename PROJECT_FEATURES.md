@@ -121,3 +121,24 @@ TASKS (Trello checklist)
 - [ ] Display the list of registered customers
 - [ ] View customer details and permitted account information
 
+
+Card serial : T-04
+Trello card : AD-US-04 - Assign and update staff roles
+Module      : Admin
+Labels      : Admin, Priority: Medium
+Estimate    : 1d
+Assigned to : Sharfuddin Asif (24-57506-2)
+
+USER STORY
+As an Admin
+I want to assign and update staff roles
+So that I can control staff responsibilities and system permissions
+
+ACCEPTANCE CRITERIA
+- The Admin can select an existing staff member and update their role.
+- The system saves the change and applies the corresponding permissions.
+
+TASKS (Trello checklist)
+- [ ] Select an existing staff member
+- [ ] Choose the new role
+- [ ] Save the change and apply the corresponding permissions
