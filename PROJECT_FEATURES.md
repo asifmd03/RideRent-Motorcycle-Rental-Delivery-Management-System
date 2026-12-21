@@ -124,6 +124,28 @@ TASKS (Trello checklist)
 - [ ] View customer details and permitted account information
 
 
+feature/T-04
+Card serial : T-04
+Trello card : AD-US-04 - Assign and update staff roles
+Module      : Admin
+Labels      : Admin, Priority: Medium
+Estimate    : 1d
+Assigned to : Sharfuddin Asif (24-57506-2)
+
+USER STORY
+As an Admin
+I want to assign and update staff roles
+So that I can control staff responsibilities and system permissions
+
+ACCEPTANCE CRITERIA
+- The Admin can select an existing staff member and update their role.
+- The system saves the change and applies the corresponding permissions.
+
+TASKS (Trello checklist)
+- [ ] Select an existing staff member
+- [ ] Choose the new role
+- [ ] Save the change and apply the corresponding permissions
+
 Card serial : T-41
 Trello card : MS-US-01 - Log in to the Maintenance Staff dashboard
 Module      : Maintenance Staff
@@ -175,9 +197,35 @@ TASKS (Trello checklist)
 - **Acceptance criteria:** Valid credentials open the Rental Manager dashboard. Invalid credentials display an error message.
 
 
+
 T-22: Add new motorcycles to the rental inventory (RM-US-02)
 Module: Rental Manager
 Member: Saiham Yousuf
 Branch: feature/T-22
 User story: As a Rental Manager, I want to add new motorcycles to the rental inventory, so that I can increase the number of motorcycles available for rental.
 Acceptance criteria: Valid motorcycle information can be submitted. The new motorcycle is saved and appears in the inventory list.
+
+feature/T-43
+
+Card serial : T-43
+Trello card : MS-US-03 - Inspect motorcycles for mechanical problems
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: Medium
+Estimate    : 1d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to inspect motorcycles for mechanical problems
+So that I can identify issues that may affect motorcycle performance or safety
+
+ACCEPTANCE CRITERIA
+- The staff member can open an assigned inspection task and record the condition of the motorcycle's mechanical components.
+
+TASKS (Trello checklist)
+- [ ] Open an assigned inspection task
+- [ ] Record the condition of mechanical components
+
+ 
+
+
