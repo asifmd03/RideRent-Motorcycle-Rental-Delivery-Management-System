@@ -550,8 +550,8 @@ ACCEPTANCE CRITERIA
 - The registration form accepts valid information, prevents duplicate email registration, and creates a customer account.
 
 TASKS (Trello checklist)
-- [ ] Enter registration details
-- [ ] Check for duplicate email registration
-- [ ] Create the customer account
+- [ ] Enter registration details.
+- [ ] Check for duplicate email registration.
+- [ ] Create the customer account.
 
 
