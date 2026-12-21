@@ -144,6 +144,108 @@ TASKS (Trello checklist)
 - [ ] Choose the new role
 - [ ] Save the change and apply the corresponding permissions
 
+Card serial : T-06
+Trello card : AD-US-06 - Activate or deactivate user accounts
+Module      : Admin
+Labels      : Admin, Priority: Medium
+Estimate    : 0.5d
+Assigned to : Sharfuddin Asif (24-57506-2)
+
+USER STORY
+As an Admin
+I want to activate or deactivate user accounts
+So that I can control user access to the system
+
+ACCEPTANCE CRITERIA
+- The Admin can change account status.
+- Deactivated users cannot access protected system functions.
+
+TASKS (Trello checklist)
+- [ ] Select a user account
+- [ ] Change the account status
+- [ ] Block deactivated users from protected functions
+
+Card serial : T-07
+Trello card : AD-US-07 - Monitor motorcycle rental bookings
+Module      : Admin
+Labels      : Admin, Priority: Medium
+Estimate    : 1d
+Assigned to : Sharfuddin Asif (24-57506-2)
+
+USER STORY
+As an Admin
+I want to monitor motorcycle rental bookings
+So that I can oversee ongoing motorcycle rental activities
+
+ACCEPTANCE CRITERIA
+- The Admin can view booking information, including customer, motorcycle, rental period, and booking status.
+
+TASKS (Trello checklist)
+- [ ] Display the list of bookings
+- [ ] Show customer, motorcycle, rental period, and booking status
+
+Card serial : T-08
+Trello card : AD-US-08 - View system activity logs
+Module      : Admin
+Labels      : Admin, Priority: Low
+Estimate    : 1.5d
+Assigned to : Sharfuddin Asif (24-57506-2)
+
+USER STORY
+As an Admin
+I want to view system activity logs
+So that I can monitor important actions performed by system users
+
+ACCEPTANCE CRITERIA
+- The system displays recorded activities with the user identity, action, and timestamp.
+
+TASKS (Trello checklist)
+- [ ] Record user actions with user identity and timestamp
+- [ ] Display the recorded activity logs
+
+Card serial : T-09
+Trello card : AD-US-09 - Generate rental and revenue reports
+Module      : Admin
+Labels      : Admin, Priority: Low
+Estimate    : 2d
+Assigned to : Sharfuddin Asif (24-57506-2)
+
+USER STORY
+As an Admin
+I want to generate rental and revenue reports
+So that I can evaluate rental activities and business performance
+
+ACCEPTANCE CRITERIA
+- The Admin can select a reporting period and view rental counts and recorded revenue information.
+
+TASKS (Trello checklist)
+- [ ] Select the reporting period
+- [ ] Display rental counts
+- [ ] Display recorded revenue information
+
+Card serial : T-10
+Trello card : AD-US-10 - View and update my personal profile
+Module      : Admin
+Labels      : Admin, Priority: Low
+Estimate    : 0.5d
+Assigned to : Sharfuddin Asif (24-57506-2)
+
+USER STORY
+As an Admin
+I want to view and update my personal profile
+So that I can maintain accurate account information
+
+ACCEPTANCE CRITERIA
+- Existing profile information is displayed.
+- Valid changes are saved successfully and a confirmation message appears.
+
+TASKS (Trello checklist)
+- [ ] Display current profile information
+- [ ] Edit profile fields
+- [ ] Save valid changes and show a confirmation message
+
+
+
 Card serial : T-41
 Trello card : MS-US-01 - Log in to the Maintenance Staff dashboard
 Module      : Maintenance Staff
