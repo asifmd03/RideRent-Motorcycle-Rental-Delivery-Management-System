@@ -59,3 +59,26 @@ their 10 cards in the feature branch of that card.
 | T-50 | MS-US-10 | View maintenance history and submit motorcycles for return-to-service approval | Sohan Ahmed |
 
 ## Feature details
+
+Card serial : T-01
+Trello card : AD-US-01 - Log in to the Admin dashboard
+Module      : Admin
+Labels      : Admin, Priority: High
+Estimate    : 1d
+Assigned to : Sharfuddin Asif (24-57506-2)
+
+USER STORY
+As an Admin
+I want to log in to the Admin dashboard
+So that I can securely access the administrative functions of the system
+
+ACCEPTANCE CRITERIA
+- Valid credentials allow access to the Admin dashboard.
+- Invalid credentials display an error message.
+
+TASKS (Trello checklist)
+- [ ] Enter email or username
+- [ ] Enter password
+- [ ] Validate credentials and open the Admin dashboard
+- [ ] Display an error message for invalid credentials
+
