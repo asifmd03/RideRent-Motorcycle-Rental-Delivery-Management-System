@@ -103,7 +103,7 @@ TASKS (Trello checklist)
 
 Card serial : T-03
 Trello card : AD-US-03 - View and manage customer accounts
-Module      : Admin
+Module      : Admin Dashboard
 Labels      : Admin, Priority: Medium
 Estimate    : 1d
 Assigned to : Sharfuddin Asif (24-57506-2)
@@ -120,6 +120,7 @@ ACCEPTANCE CRITERIA
 TASKS (Trello checklist)
 - [ ] Display the list of registered customers
 - [ ] View customer details and permitted account information
+
 
 
 Card serial : T-04
@@ -142,3 +143,54 @@ TASKS (Trello checklist)
 - [ ] Select an existing staff member
 - [ ] Choose the new role
 - [ ] Save the change and apply the corresponding permissions
+
+Card serial : T-41
+Trello card : MS-US-01 - Log in to the Maintenance Staff dashboard
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: High
+Estimate    : 1d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to log in to the Maintenance Staff dashboard
+So that I can access motorcycle inspection and maintenance functions
+
+ACCEPTANCE CRITERIA
+- Valid credentials open the Maintenance Staff dashboard.
+- Invalid credentials display an error message.
+
+TASKS (Trello checklist)
+- [ ] Enter email or username
+- [ ] Enter password
+- [ ] Validate credentials and open the Maintenance Staff dashboard
+- [ ] Display an error message for invalid credentials
+
+Card serial : T-42
+Trello card : MS-US-02 - View assigned motorcycle maintenance tasks
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: High
+Estimate    : 1d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to view assigned motorcycle maintenance tasks
+So that I can identify motorcycles that require inspection or repair
+
+ACCEPTANCE CRITERIA
+- The dashboard displays assigned maintenance tasks with motorcycle details, reported issues, and current task status.
+
+TASKS (Trello checklist)
+- [ ] Display assigned maintenance tasks
+- [ ] Show motorcycle details, reported issues, and current task status
+
+
+# T-21: Log in to the Rental Manager dashboard (RM-US-01)
+
+- **Module:** Rental Manager
+- **Member:** Saiham Yousuf
+- **Branch:** `feature/T-21`
+- **User story:** As a Rental Manager, I want to log in to the Rental Manager dashboard, so that I can access motorcycle rental management functions.
+- **Acceptance criteria:** Valid credentials open the Rental Manager dashboard. Invalid credentials display an error message.
+
