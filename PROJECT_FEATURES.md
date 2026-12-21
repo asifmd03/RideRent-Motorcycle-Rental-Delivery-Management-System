@@ -100,6 +100,7 @@ TASKS (Trello checklist)
 - [ ] Validate credentials and open the Admin dashboard
 - [ ] Display an error message for invalid credentials
 
+feature/T-03
 
 Card serial : T-03
 Trello card : AD-US-03 - View and manage customer accounts
@@ -120,4 +121,27 @@ ACCEPTANCE CRITERIA
 TASKS (Trello checklist)
 - [ ] Display the list of registered customers
 - [ ] View customer details and permitted account information
+
+
+Card serial : T-41
+Trello card : MS-US-01 - Log in to the Maintenance Staff dashboard
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: High
+Estimate    : 1d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to log in to the Maintenance Staff dashboard
+So that I can access motorcycle inspection and maintenance functions
+
+ACCEPTANCE CRITERIA
+- Valid credentials open the Maintenance Staff dashboard.
+- Invalid credentials display an error message.
+
+TASKS (Trello checklist)
+- [ ] Enter email or username
+- [ ] Enter password
+- [ ] Validate credentials and open the Maintenance Staff dashboard
+- [ ] Display an error message for invalid credentials
 

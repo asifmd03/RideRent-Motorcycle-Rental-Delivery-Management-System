@@ -12,3 +12,4 @@ All notable changes to this project are listed here. Newest changes are at the t
 - T-03 (AD-US-03): View and manage customer accounts.
 
 dev
+- T-41 (MS-US-01): Log in to the Maintenance Staff dashboard.
