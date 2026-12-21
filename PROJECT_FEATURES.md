@@ -100,11 +100,11 @@ TASKS (Trello checklist)
 - [ ] Validate credentials and open the Admin dashboard
 - [ ] Display an error message for invalid credentials
 
-<<<<<<< HEAD
+
 
 Card serial : T-03
 Trello card : AD-US-03 - View and manage customer accounts
-Module      : Admin
+Module      : Admin Dashboard
 Labels      : Admin, Priority: Medium
 Estimate    : 1d
 Assigned to : Sharfuddin Asif (24-57506-2)
@@ -122,7 +122,7 @@ TASKS (Trello checklist)
 - [ ] Display the list of registered customers
 - [ ] View customer details and permitted account information
 
-=======
+
 Card serial : T-41
 Trello card : MS-US-01 - Log in to the Maintenance Staff dashboard
 Module      : Maintenance Staff
@@ -144,4 +144,4 @@ TASKS (Trello checklist)
 - [ ] Enter password
 - [ ] Validate credentials and open the Maintenance Staff dashboard
 - [ ] Display an error message for invalid credentials
->>>>>>> 7176924e8beb31edb493d86e18b753d21fab8edf
+
