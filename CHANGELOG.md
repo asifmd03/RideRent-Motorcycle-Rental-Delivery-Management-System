@@ -10,3 +10,4 @@ All notable changes to this project are listed here. Newest changes are at the t
 - T-02 (AD-US-02): Create new staff accounts.
 - T-01 (AD-US-01): Log in to the Admin dashboard.
 dev
+- T-41 (MS-US-01): Log in to the Maintenance Staff dashboard.
