@@ -55,6 +55,7 @@ All notable changes to this project are listed here. Newest changes are at the t
 * T-31 (DS-US-01): Log in to the Delivery Staff dashboard.
 * T-32 (DS-US-02): View assigned motorcycle delivery tasks.
 * T-33 (DS-US-03): Accept or decline delivery assignments.
+- T-35 (DS-US-05): Update delivery status.
 
 =======
 - T-02 (AD-US-02): Create new staff accounts.

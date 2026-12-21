@@ -795,3 +795,24 @@ TASKS (Trello checklist)
 
 
 
+Card serial : T-35
+Trello card : DS-US-05 - Update delivery status
+Module      : Delivery Staff
+Labels      : Delivery Staff, Priority: High
+Estimate    : 1d
+Assigned to : Toufik Rahman (24-57546-2)
+
+USER STORY
+As a Delivery Staff
+I want to update delivery status
+So that I can inform customers and managers about delivery progress
+
+ACCEPTANCE CRITERIA
+- Delivery status can be updated using allowed values such as Pending, On the Way, and Delivered.
+- Changes are saved successfully.
+
+TASKS (Trello checklist)
+- [ ] Select a delivery task
+- [ ] Choose a status (Pending, On the Way, Delivered)
+- [ ] Save the status change
+
