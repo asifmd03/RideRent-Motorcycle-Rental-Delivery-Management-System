@@ -165,6 +165,25 @@ TASKS (Trello checklist)
 - [ ] Change the account status
 - [ ] Block deactivated users from protected functions
 
+Card serial : T-07
+Trello card : AD-US-07 - Monitor motorcycle rental bookings
+Module      : Admin
+Labels      : Admin, Priority: Medium
+Estimate    : 1d
+Assigned to : Sharfuddin Asif (24-57506-2)
+
+USER STORY
+As an Admin
+I want to monitor motorcycle rental bookings
+So that I can oversee ongoing motorcycle rental activities
+
+ACCEPTANCE CRITERIA
+- The Admin can view booking information, including customer, motorcycle, rental period, and booking status.
+
+TASKS (Trello checklist)
+- [ ] Display the list of bookings
+- [ ] Show customer, motorcycle, rental period, and booking status
+
 
 Card serial : T-41
 Trello card : MS-US-01 - Log in to the Maintenance Staff dashboard
