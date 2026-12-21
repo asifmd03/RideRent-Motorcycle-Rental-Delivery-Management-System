@@ -165,7 +165,7 @@ TASKS (Trello checklist)
 - [ ] Enter password
 - [ ] Validate credentials and open the Maintenance Staff dashboard
 - [ ] Display an error message for invalid credentials
-ours
+
 Card serial : T-42
 Trello card : MS-US-02 - View assigned motorcycle maintenance tasks
 Module      : Maintenance Staff
@@ -193,6 +193,30 @@ TASKS (Trello checklist)
 - **Branch:** `feature/T-21`
 - **User story:** As a Rental Manager, I want to log in to the Rental Manager dashboard, so that I can access motorcycle rental management functions.
 - **Acceptance criteria:** Valid credentials open the Rental Manager dashboard. Invalid credentials display an error message.
+
+
+Card serial : T-05
+Trello card : AD-US-05 - Approve or reject customer driving licenses
+Module      : Admin
+Labels      : Admin, Priority: High
+Estimate    : 1d
+Assigned to : Sharfuddin Asif (24-57506-2)
+
+USER STORY
+As an Admin
+I want to approve or reject customer driving licenses
+So that I can verify customer eligibility before motorcycle rental
+
+ACCEPTANCE CRITERIA
+- Submitted licenses can be marked Approved or Rejected.
+- The customer can view the verification status.
+
+TASKS (Trello checklist)
+- [ ] Display submitted driving licenses
+- [ ] View license details and document
+- [ ] Mark the license as Approved or Rejected
+- [ ] Show the verification status to the customer
+
 
 
 
@@ -366,3 +390,4 @@ TASKS (Trello checklist)
 - [ ] Display the motorcycle's maintenance history
 - [ ] Submit a completed motorcycle for review
 - [ ] Keep the motorcycle unavailable until the Rental Manager authorizes return to service
+
