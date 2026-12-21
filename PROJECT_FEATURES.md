@@ -641,3 +641,26 @@ TASKS (Trello checklist)
 - [ ] Display the status as Pending, Approved, or Rejected
 
 
+Card serial : T-16
+Trello card : CU-US-06 - Book a motorcycle for a selected rental period
+Module      : Customer
+Labels      : Customer, Priority: High
+Estimate    : 2d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to book a motorcycle for a selected rental period
+So that I can reserve a motorcycle when needed
+
+ACCEPTANCE CRITERIA
+- Customers with an approved license can select an available motorcycle and rental period.
+- A booking is created, and the estimated rental cost is displayed.
+
+TASKS (Trello checklist)
+- [ ] Check that the customer's license is approved
+- [ ] Select an available motorcycle and rental period
+- [ ] Display the estimated rental cost
+- [ ] Create the booking
+
+
