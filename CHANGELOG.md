@@ -80,6 +80,8 @@ All notable changes to this project are listed here. Newest changes are at the t
 - T-23: Added the ability to update existing motorcycle information in the rental inventory.
 - T-31 (DS-US-01): Log in to the Delivery Staff dashboard.
 - T-32 (DS-US-02): View assigned motorcycle delivery tasks.
+- T-34 (DS-US-04): View customer delivery addresses and contact information.
+
 
 T-11 (CU-US-01)  : Register a new account
 T-12 (CU-US-02): Log in to my account
@@ -91,4 +93,5 @@ T-17 (CU-US-07): Request home delivery of my booked motorcycle
 T-18 (CU-US-08): Make rental payments and view payment status
 T-19(CU-US-09): Track my booking and motorcycle delivery status
 T-20(CU-US-10): View rental history and cancel eligible bookings
+
 
