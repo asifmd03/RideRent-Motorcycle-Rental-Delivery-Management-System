@@ -24,6 +24,7 @@ All notable changes to this project are listed here. Newest changes are at the t
 * T-49 (MS-US-09): Inspect helmets and record their condition.
 * T-23: Added the ability to update existing motorcycle information in the rental inventory.
 * T-31: DS-US-01 - Log in to the Delivery Staff dashboard
+
 - T-32 (DS-US-02): View assigned motorcycle delivery tasks.
 
 
