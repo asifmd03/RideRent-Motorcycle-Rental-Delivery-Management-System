@@ -59,3 +59,23 @@ their 10 cards in the feature branch of that card.
 | T-50 | MS-US-10 | View maintenance history and submit motorcycles for return-to-service approval | Sohan Ahmed |
 
 ## Feature details
+Card serial : T-02
+Trello card : AD-US-02 - Create new staff accounts
+Module      : Admin
+Labels      : Admin, Priority: High
+Estimate    : 1d
+Assigned to : Sharfuddin Asif (24-57506-2)
+
+USER STORY
+As an Admin
+I want to create new staff accounts
+So that I can register staff members in the system
+
+ACCEPTANCE CRITERIA
+- A staff account is created with valid information and an assigned role.
+- The new account appears in the staff list.
+
+TASKS (Trello checklist)
+- [ ] Enter staff name, contact information, and email
+- [ ] Select the staff role
+- [ ] Save the account and display it in the staff list
