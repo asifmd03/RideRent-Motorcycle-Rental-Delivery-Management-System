@@ -195,4 +195,26 @@ TASKS (Trello checklist)
 - **Branch:** `feature/T-21`
 - **User story:** As a Rental Manager, I want to log in to the Rental Manager dashboard, so that I can access motorcycle rental management functions.
 - **Acceptance criteria:** Valid credentials open the Rental Manager dashboard. Invalid credentials display an error message.
+feature/T-43
+
+Card serial : T-43
+Trello card : MS-US-03 - Inspect motorcycles for mechanical problems
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: Medium
+Estimate    : 1d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to inspect motorcycles for mechanical problems
+So that I can identify issues that may affect motorcycle performance or safety
+
+ACCEPTANCE CRITERIA
+- The staff member can open an assigned inspection task and record the condition of the motorcycle's mechanical components.
+
+TASKS (Trello checklist)
+- [ ] Open an assigned inspection task
+- [ ] Record the condition of mechanical components
+
  
+ dev

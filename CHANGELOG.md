@@ -26,4 +26,5 @@ feature/T-02
 * T-41 (MS-US-01): Log in to the Maintenance Staff dashboard.
 * T-42 (MS-US-02) : View assigned motorcycle maintenance tasks
 * T-21 (RM-US-01): Log in to the Rental Manager dashboard.
+* T-43 (MS-US-03): Inspect motorcycles for mechanical problems.
 
