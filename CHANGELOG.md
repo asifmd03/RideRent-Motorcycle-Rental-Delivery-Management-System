@@ -34,6 +34,7 @@ All notable changes to this project are listed here. Newest changes are at the t
 
 * T-46 (MS-US-06): Update maintenance task status.
 * T-47 (MS-US-07): Record completed motorcycle repairs.
+* T-48 (MS-US-08): Track replaced motorcycle parts and maintenance costs.
 
 
 * T-23: Added the ability to update existing motorcycle information in the rental inventory.
