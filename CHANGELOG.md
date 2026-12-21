@@ -58,3 +58,4 @@ T-13 (CU-US-03): Browse and filter available motorcycles
 T-14 (CU-US-04): View motorcycle details, rental prices, and availability
 T-15 (CU-US-05): Upload my driving license for verification
 T-16 (CU-US-06): Book a motorcycle for a selected rental period
+T-17 (CU-US-07): Request home delivery of my booked motorcycle
