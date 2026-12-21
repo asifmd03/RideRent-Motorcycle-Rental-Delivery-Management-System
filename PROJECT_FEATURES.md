@@ -102,9 +102,10 @@ TASKS (Trello checklist)
 
 feature/T-03
 
+
 Card serial : T-03
 Trello card : AD-US-03 - View and manage customer accounts
-Module      : Admin
+Module      : Admin Dashboard
 Labels      : Admin, Priority: Medium
 Estimate    : 1d
 Assigned to : Sharfuddin Asif (24-57506-2)
@@ -163,6 +164,15 @@ ACCEPTANCE CRITERIA
 TASKS (Trello checklist)
 - [ ] Display assigned maintenance tasks
 - [ ] Show motorcycle details, reported issues, and current task status
+
+
+# T-21: Log in to the Rental Manager dashboard (RM-US-01)
+
+- **Module:** Rental Manager
+- **Member:** Saiham Yousuf
+- **Branch:** `feature/T-21`
+- **User story:** As a Rental Manager, I want to log in to the Rental Manager dashboard, so that I can access motorcycle rental management functions.
+- **Acceptance criteria:** Valid credentials open the Rental Manager dashboard. Invalid credentials display an error message.
 
 Card serial : T-43
 Trello card : MS-US-03 - Inspect motorcycles for mechanical problems
