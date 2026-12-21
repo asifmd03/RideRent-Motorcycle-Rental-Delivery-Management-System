@@ -664,3 +664,25 @@ TASKS (Trello checklist)
 - [ ] Create the booking
 
 
+Card serial : T-17
+Trello card : CU-US-07 - Request home delivery of my booked motorcycle
+Module      : Customer
+Labels      : Customer, Priority: Medium
+Estimate    : 1d
+Assigned to : Saimun Haque Fahim (24-57574-2)
+
+USER STORY
+As a Customer
+I want to request home delivery of my booked motorcycle
+So that I can receive the motorcycle at my preferred location
+
+ACCEPTANCE CRITERIA
+- The customer can enter a valid delivery address.
+- The delivery request is saved and becomes available for processing.
+
+TASKS (Trello checklist)
+- [ ] Select the home delivery option for a booking
+- [ ] Enter a valid delivery address
+- [ ] Save the delivery request for processing
+
+
