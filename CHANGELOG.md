@@ -11,6 +11,7 @@ All notable changes to this project are listed here. Newest changes are at the t
 - T-01 (AD-US-01): Log in to the Admin dashboard.
 - T-03 (AD-US-03): View and manage customer accounts.
 - T-04 (AD-US-04): Assign and update staff roles.
+- T-05 (AD-US-05): Approve or reject customer driving licenses.
 
 
 
