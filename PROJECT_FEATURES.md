@@ -102,9 +102,10 @@ TASKS (Trello checklist)
 
 feature/T-03
 
+
 Card serial : T-03
 Trello card : AD-US-03 - View and manage customer accounts
-Module      : Admin
+Module      : Admin Dashboard
 Labels      : Admin, Priority: Medium
 Estimate    : 1d
 Assigned to : Sharfuddin Asif (24-57506-2)
