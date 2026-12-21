@@ -9,4 +9,6 @@ All notable changes to this project are listed here. Newest changes are at the t
  feature/T-02
 - T-02 (AD-US-02): Create new staff accounts.
 - T-01 (AD-US-01): Log in to the Admin dashboard.
+- T-03 (AD-US-03): View and manage customer accounts.
+
 dev
