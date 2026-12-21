@@ -247,3 +247,23 @@ ACCEPTANCE CRITERIA
 TASKS (Trello checklist)
 - [ ] Enter inspection findings
 - [ ] Save the findings with the motorcycle, inspection date, and staff identity
+
+Card serial : T-46
+Trello card : MS-US-06 - Update maintenance task status
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: High
+Estimate    : 0.5d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to update maintenance task status
+So that I can track the progress of motorcycle maintenance work
+
+ACCEPTANCE CRITERIA
+- Authorized maintenance tasks can be updated to statuses such as Pending, In Progress, and Completed. Changes are saved and displayed.
+
+TASKS (Trello checklist)
+- [ ] Select a maintenance task
+- [ ] Choose a status (Pending, In Progress, Completed)
+- [ ] Save and display the updated status
