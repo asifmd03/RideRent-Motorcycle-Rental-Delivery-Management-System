@@ -100,3 +100,24 @@ TASKS (Trello checklist)
 - [ ] Validate credentials and open the Admin dashboard
 - [ ] Display an error message for invalid credentials
 
+
+Card serial : T-03
+Trello card : AD-US-03 - View and manage customer accounts
+Module      : Admin
+Labels      : Admin, Priority: Medium
+Estimate    : 1d
+Assigned to : Sharfuddin Asif (24-57506-2)
+
+USER STORY
+As an Admin
+I want to view and manage customer accounts
+So that I can monitor customer information and manage registered users
+
+ACCEPTANCE CRITERIA
+- The customer list displays registered users.
+- The Admin can view customer details and permitted account information.
+
+TASKS (Trello checklist)
+- [ ] Display the list of registered customers
+- [ ] View customer details and permitted account information
+
