@@ -59,7 +59,7 @@ All notable changes to this project are listed here. Newest changes are at the t
 - T-37 (DS-US-07): Record motorcycle condition during delivery.
 - T-38 (DS-US-08): View assigned motorcycle pickup tasks.
 - T-39 (DS-US-09): Confirm motorcycle collection and return.
-
+- T-40 (DS-US-10): View completed delivery and pickup history.
 
 
 - T-02 (AD-US-02): Create new staff accounts.
