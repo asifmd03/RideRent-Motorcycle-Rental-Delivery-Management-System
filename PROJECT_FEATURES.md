@@ -283,3 +283,23 @@ Select a motorcycle from the inventory.
 Edit permitted motorcycle information.
 Save the changes to the inventory.
 
+
+Card serial : T-47
+Trello card : MS-US-07 - Record completed motorcycle repairs
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: Medium
+Estimate    : 1d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to record completed motorcycle repairs
+So that I can maintain a history of repair activities
+
+ACCEPTANCE CRITERIA
+- Repair details can be submitted for a maintenance task.
+- The completed repair record is saved against the motorcycle.
+
+TASKS (Trello checklist)
+- [ ] Enter repair details for a maintenance task
+- [ ] Save the completed repair record against the motorcycle
