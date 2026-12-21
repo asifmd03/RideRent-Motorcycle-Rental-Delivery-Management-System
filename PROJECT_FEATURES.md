@@ -535,4 +535,26 @@ TASKS (Trello checklist)
 - [ ] Show relevant booking information
 
 
+Card serial : T-33
+Trello card : DS-US-03 - Accept or decline delivery assignments
+Module      : Delivery Staff
+Labels      : Delivery Staff, Priority: Medium
+Estimate    : 0.5d
+Assigned to : Toufik Rahman (24-57546-2)
+
+USER STORY
+As a Delivery Staff
+I want to accept or decline delivery assignments
+So that I can manage my assigned responsibilities
+
+ACCEPTANCE CRITERIA
+- A pending assignment can be accepted or declined.
+- Its status updates, and the Rental Manager can view the result.
+
+TASKS (Trello checklist)
+- [ ] View pending assignments
+- [ ] Accept or decline an assignment
+- [ ] Update the status so the Rental Manager can view the result
+
+
 
