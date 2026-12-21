@@ -53,3 +53,4 @@ All notable changes to this project are listed here. Newest changes are at the t
 - T-32 (DS-US-02): View assigned motorcycle delivery tasks.
 
 T-21 (CU-US-01)  : Register a new account
+T-22 (CU-US-02): Log in to my account
