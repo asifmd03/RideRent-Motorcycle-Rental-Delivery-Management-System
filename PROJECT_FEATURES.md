@@ -173,3 +173,11 @@ TASKS (Trello checklist)
 - **Branch:** `feature/T-21`
 - **User story:** As a Rental Manager, I want to log in to the Rental Manager dashboard, so that I can access motorcycle rental management functions.
 - **Acceptance criteria:** Valid credentials open the Rental Manager dashboard. Invalid credentials display an error message.
+
+
+T-22: Add new motorcycles to the rental inventory (RM-US-02)
+Module: Rental Manager
+Member: Saiham Yousuf
+Branch: feature/T-22
+User story: As a Rental Manager, I want to add new motorcycles to the rental inventory, so that I can increase the number of motorcycles available for rental.
+Acceptance criteria: Valid motorcycle information can be submitted. The new motorcycle is saved and appears in the inventory list.
