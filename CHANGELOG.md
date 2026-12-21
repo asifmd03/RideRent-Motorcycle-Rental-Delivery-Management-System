@@ -31,5 +31,6 @@ feature/T-02
 
 * T-43 (MS-US-03): Inspect motorcycles for mechanical problems.
 * T-44 (MS-US-04): Record motorcycle inspection results.
+* T-46 (MS-US-06): Update maintenance task status.
 
 
