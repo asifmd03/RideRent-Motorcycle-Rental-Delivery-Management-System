@@ -144,6 +144,28 @@ TASKS (Trello checklist)
 - [ ] Choose the new role
 - [ ] Save the change and apply the corresponding permissions
 
+Card serial : T-06
+Trello card : AD-US-06 - Activate or deactivate user accounts
+Module      : Admin
+Labels      : Admin, Priority: Medium
+Estimate    : 0.5d
+Assigned to : Sharfuddin Asif (24-57506-2)
+
+USER STORY
+As an Admin
+I want to activate or deactivate user accounts
+So that I can control user access to the system
+
+ACCEPTANCE CRITERIA
+- The Admin can change account status.
+- Deactivated users cannot access protected system functions.
+
+TASKS (Trello checklist)
+- [ ] Select a user account
+- [ ] Change the account status
+- [ ] Block deactivated users from protected functions
+
+
 Card serial : T-41
 Trello card : MS-US-01 - Log in to the Maintenance Staff dashboard
 Module      : Maintenance Staff
