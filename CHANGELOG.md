@@ -11,6 +11,7 @@ All notable changes to this project are listed here. Newest changes are at the t
 - T-03 (AD-US-03): View and manage customer accounts.
 - T-04 (AD-US-04): Assign and update staff roles.
 - T-05 (AD-US-05): Approve or reject customer driving licenses.
+- T-06 (AD-US-06): Activate or deactivate user accounts.
 - T-41 (MS-US-01): Log in to the Maintenance Staff dashboard.
 - T-42 (MS-US-02): View assigned motorcycle maintenance tasks.
 - T-21 (RM-US-01): Log in to the Rental Manager dashboard.
