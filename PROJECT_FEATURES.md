@@ -324,3 +324,24 @@ TASKS (Trello checklist)
 - [ ] Enter replaced parts, quantities, and costs
 - [ ] Save the records
 - [ ] Calculate the recorded maintenance total
+
+Card serial : T-49
+Trello card : MS-US-09 - Inspect helmets and record their condition
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: Medium
+Estimate    : 1d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to inspect helmets and record their condition
+So that I can help maintain the condition of protective equipment provided with motorcycles
+
+ACCEPTANCE CRITERIA
+- Helmet inspection results can be recorded.
+- Items identified as damaged are marked as unsuitable for rental use.
+
+TASKS (Trello checklist)
+- [ ] Select a helmet
+- [ ] Record the inspection result
+- [ ] Mark damaged helmets as unsuitable for rental use
