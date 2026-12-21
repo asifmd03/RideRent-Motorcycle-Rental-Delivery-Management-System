@@ -345,3 +345,24 @@ TASKS (Trello checklist)
 - [ ] Select a helmet
 - [ ] Record the inspection result
 - [ ] Mark damaged helmets as unsuitable for rental use
+
+Card serial : T-50
+Trello card : MS-US-10 - View maintenance history and submit motorcycles for return-to-service approval
+Module      : Maintenance Staff
+Labels      : Maintenance Staff, Priority: Medium
+Estimate    : 1.5d
+Assigned to : Sohan Ahmed (24-57545-2)
+
+USER STORY
+As a Maintenance Staff
+I want to view maintenance history and submit motorcycles for return-to-service approval
+So that I can review previous maintenance work and request that repaired motorcycles become available again
+
+ACCEPTANCE CRITERIA
+- The system displays motorcycle maintenance history.
+- Staff can submit a completed motorcycle for review, and its availability remains restricted until the Rental Manager authorizes its return to service.
+
+TASKS (Trello checklist)
+- [ ] Display the motorcycle's maintenance history
+- [ ] Submit a completed motorcycle for review
+- [ ] Keep the motorcycle unavailable until the Rental Manager authorizes return to service
