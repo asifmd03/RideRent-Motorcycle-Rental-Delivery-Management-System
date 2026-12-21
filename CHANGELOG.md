@@ -52,7 +52,8 @@ All notable changes to this project are listed here. Newest changes are at the t
 - T-31 (DS-US-01): Log in to the Delivery Staff dashboard.
 - T-32 (DS-US-02): View assigned motorcycle delivery tasks.
 
-T-21 (CU-US-01)  : Register a new account
-T-22 (CU-US-02): Log in to my account
-T-23 (CU-US-03): Browse and filter available motorcycles
-T-24 (CU-US-04): View motorcycle details, rental prices, and availability
+T-11 (CU-US-01)  : Register a new account
+T-12 (CU-US-02): Log in to my account
+T-13 (CU-US-03): Browse and filter available motorcycles
+T-14 (CU-US-04): View motorcycle details, rental prices, and availability
+T-15 (CU-US-05): Upload my driving license for verification
